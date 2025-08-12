@@ -10,3 +10,4 @@ obj/
 *.csproj
 *.idea/.idea/
 *.csproj
+.idea
